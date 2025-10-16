@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+/* DO NOT CHANGE */
+@import "tailwindcss";
+@import "tw-animate-css";
+@custom-variant dark (&:is(.dark *));
+
+/* DO NOT CHANGE */
+@theme inline {
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+/* NEO BRUTALISM THEME */
+:root {
+  --radius: 0px;
+  --background: #FFFFFF;
+  --foreground: #000000;
+  --card: #00FF80;
+  --card-foreground: #000000;
+  --popover: #FF0080;
+  --popover-foreground: #FFFFFF;
+  --primary: #FF0080;
+  --primary-foreground: #FFFFFF;
+  --secondary: #0080FF;
+  --secondary-foreground: #FFFFFF;
+  --muted: #FFFF00;
+  --muted-foreground: #000000;
+  --accent: #00FF80;
+  --accent-foreground: #000000;
+  --destructive: #FF4444;
+  --border: #000000;
+  --input: #FFFFFF;
+  --ring: #FF0080;
+  --chart-1: #FF0080;
+  --chart-2: #00FF80;
+  --chart-3: #0080FF;
+  --chart-4: #FFFF00;
+  --chart-5: #FF4444;
+  --sidebar: #0080FF;
+  --sidebar-foreground: #FFFFFF;
+  --sidebar-primary: #FF0080;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #00FF80;
+  --sidebar-accent-foreground: #000000;
+  --sidebar-border: #000000;
+  --sidebar-ring: #FF0080;
+}
+
+.dark {
+  --background: #000000;
+  --foreground: #FFFFFF;
+  --card: #FF0080;
+  --card-foreground: #FFFFFF;
+  --popover: #00FF80;
+  --popover-foreground: #000000;
+  --primary: #00FF80;
+  --primary-foreground: #000000;
+  --secondary: #FF0080;
+  --secondary-foreground: #FFFFFF;
+  --muted: #0080FF;
+  --muted-foreground: #FFFFFF;
+  --accent: #FFFF00;
+  --accent-foreground: #000000;
+  --destructive: #FF4444;
+  --border: #FFFFFF;
+  --input: #000000;
+  --ring: #00FF80;
+  --chart-1: #00FF80;
+  --chart-2: #FF0080;
+  --chart-3: #0080FF;
+  --chart-4: #FFFF00;
+  --chart-5: #FF4444;
+  --sidebar: #FF0080;
+  --sidebar-foreground: #FFFFFF;
+  --sidebar-primary: #00FF80;
+  --sidebar-primary-foreground: #000000;
+  --sidebar-accent: #0080FF;
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: #FFFFFF;
+  --sidebar-ring: #00FF80;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    font-family: 'Space Grotesk', sans-serif;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  button:not([disabled]),
+  [role="button"]:not([disabled]) {
+    cursor: pointer;
+  }
+}
+
+/* Neo Brutalism Styles */
+.neo-brutal {
+  border: 4px solid #000000 !important;
+  box-shadow: 8px 8px 0px #000000 !important;
+  border-radius: 0px !important;
+}
+
+.neo-brutal-hover:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 12px 12px 0px #000000 !important;
+}
+
+.neo-brutal-active:active {
+  transform: translate(4px, 4px);
+  box-shadow: 4px 4px 0px #000000 !important;
+}
+
+.neo-brutal-text {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.neo-brutal-shadow {
+  text-shadow: 4px 4px 0px #000000;
+}
+
+.neo-brutal-panel {
+  background: linear-gradient(45deg, var(--primary), var(--accent));
+  border: 4px solid #000000;
+  box-shadow: 12px 12px 0px #000000;
+  transform: rotate(-2deg);
+}
+
+.code-block {
+  background: #000000 !important;
+  color: #00FF80 !important;
+  border: 4px solid #00FF80 !important;
+  box-shadow: 8px 8px 0px #00FF80 !important;
+  font-family: 'Courier New', monospace !important;
+}
